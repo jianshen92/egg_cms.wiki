@@ -27,7 +27,7 @@ eGG Articles are divided into type `News` and `Press`. Articles and announcement
 * Thumbnail Banner
 
 # eGG Programmes
-Programme page display eGG in house contents in details, including programme descriptions and youtube episode. Pages created under this category will be displayed at http://egg.network/programme
+Programme page display eGG in house contents in details, including programme descriptions and youtube episode. Pages created under this category will be displayed at http://egg.network/programmes
 * Title
 * Short Description
 * Description

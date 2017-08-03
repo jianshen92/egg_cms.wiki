@@ -13,8 +13,27 @@ Live Events are events that will be broadcast/broadcasted live on eGG TV Channel
 * Programme ID
 * Twitch Channel
 * Youtube Channel
-* Banner
+* Banner/Thumbnail Banner
 
 # eGG Articles
+* Title
+* Article Type 
+* Subtitle 
+* Body
+* Publish Date
+* Author
+* Banner
+* Thumbnail Banner
 
 # eGG Programmes
+* Title
+* Short Description
+* Description
+* Programme Info
+* * Genre
+* * Host
+* * Air Time
+* * Tv Rating
+* Youtube Episode
+* Banner
+* Thumbnail Banner

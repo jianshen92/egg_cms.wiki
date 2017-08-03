@@ -30,7 +30,7 @@ Live Events are events that will be broadcast/broadcasted live on eGG TV Channel
 * Short Description
 * Description
 * Programme Info
-** Genre
+  * Genre
 ** Host
 ** Air Time
 ** Tv Rating

@@ -4,7 +4,16 @@ Each page contains a unique contents that will be displayed somewhere in the web
 * Programme Page
 
 # eGG Live Event
-This 
+Live Events are events that will be broadcast/broadcasted live on eGG TV Channel. Pages created under this category will be displayed at http://egg.network/events
+* Title
+* Description
+* Short Description
+* Event Dates
+* Web URL
+* Programme ID
+* Twitch Channel
+* Youtube Channel
+* Banner
 
 # eGG Articles
 

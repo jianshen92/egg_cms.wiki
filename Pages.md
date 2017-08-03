@@ -16,6 +16,7 @@ Live Events are events that will be broadcast/broadcasted live on eGG TV Channel
 * Banner/Thumbnail Banner
 
 # eGG Articles
+eGG Articles are divided into type `News` and `Press`. Articles and announcements falls under `News`, while official press releases are under `Press`. Pages created under this category will be displayed at http://egg.network/news
 * Title
 * Article Type 
 * Subtitle 
@@ -26,14 +27,15 @@ Live Events are events that will be broadcast/broadcasted live on eGG TV Channel
 * Thumbnail Banner
 
 # eGG Programmes
+Programme page display eGG in house contents in details, including programme descriptions and youtube episode. Pages created under this category will be displayed at http://egg.network/programme
 * Title
 * Short Description
 * Description
 * Programme Info
   * Genre
-** Host
-** Air Time
-** Tv Rating
+  * Host
+  * Air Time
+  * Tv Rating
 * Youtube Episode
 * Banner
 * Thumbnail Banner

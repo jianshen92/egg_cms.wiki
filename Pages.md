@@ -42,4 +42,5 @@ Programme page display eGG in house contents in details, including programme des
 
 ## Common restrictions to the inputs
 `Any Images`: Try to keep image size below 1MB to prevent taxing user's bandwidth as well as improve user experience through better transfer speed.
+
 `Thumbnail Banner`: Image should be 2:1 ratio to prevent squeezing of the image. (i.e. 600px X 300px)

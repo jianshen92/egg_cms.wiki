@@ -13,3 +13,4 @@ With the connection of the CMS to the site :
 ## Features
 * [Pages](https://github.com/jianshen92/egg_cms/wiki/Pages)
 * [User Type](https://github.com/jianshen92/egg_cms/wiki/User-Type)
+* [Streams](https://github.com/jianshen92/egg_cms/wiki/Streams)
